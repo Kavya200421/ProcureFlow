@@ -183,3 +183,20 @@ call any other third-party REST API.
 - Add automated unit/integration tests
 - Cache AI summaries so repeated calls don't hit the LLM API again
 - Add a supplier performance/analytics endpoint
+---
+
+## Screenshots
+
+ProcureFlow is API-only — there is no UI. These are real screenshots of the API returning JSON.
+
+### Purchase orders
+
+![Purchase orders API response](docs/screenshots/procureflow-api-orders.png)
+
+### Suppliers
+
+![Suppliers API response](docs/screenshots/procureflow-api-suppliers.png)
+
+### Demo video
+
+[Watch the demo video (15.5s)](docs/demo-video.mp4) — assembled from 31 real screenshots of the live apps; it is not a continuous screen recording.
